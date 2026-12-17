@@ -1,0 +1,75 @@
+{
+  "initialization": {
+    "n_batches": 30,
+    "repetitions_per_batch": 4096,
+    "median_ns": 14801.950806,
+    "q1_ns": 14678.77520725,
+    "q3_ns": 14919.641723749999,
+    "min_ns": 14617.679932,
+    "max_ns": 15182.51416,
+    "timer_pair_median_ns": 15.0,
+    "timer_pair_fraction_of_median": 0.001013379938671308,
+    "precision": "PASS",
+    "min_batch_measured_ms": 59.874017
+  },
+  "first_usable_word": {
+    "n_batches": 30,
+    "repetitions_per_batch": 4096,
+    "median_ns": 14684.0059815,
+    "q1_ns": 14614.267089500001,
+    "q3_ns": 14738.764526250001,
+    "min_ns": 14599.093018,
+    "max_ns": 14880.835205,
+    "timer_pair_median_ns": 15.0,
+    "timer_pair_fraction_of_median": 0.0010215196056783218,
+    "precision": "PASS",
+    "min_batch_measured_ms": 59.797885
+  },
+  "keystream_16384": {
+    "n_batches": 30,
+    "repetitions_per_batch": 2048,
+    "median_ns": 26365.3273925,
+    "q1_ns": 26140.7734375,
+    "q3_ns": 26816.1698,
+    "min_ns": 26033.813965,
+    "max_ns": 27196.446777,
+    "timer_pair_median_ns": 15.0,
+    "timer_pair_fraction_of_median": 0.0005689290247261245,
+    "precision": "PASS",
+    "min_batch_measured_ms": 53.317251,
+    "throughput_Mb_s": 4971.3776752601725
+  },
+  "block_64": {
+    "n_batches": 30,
+    "repetitions_per_batch": 2048,
+    "median_ns": 147.37230599999998,
+    "q1_ns": 146.96920075000003,
+    "q3_ns": 148.34454599999998,
+    "min_ns": 146.590466,
+    "max_ns": 176.311131,
+    "timer_pair_median_ns": 15.0,
+    "timer_pair_fraction_of_median": 0.10178303106690888,
+    "precision": "INSUFFICIENT",
+    "min_batch_measured_ms": 76.855622
+  },
+  "complete_image": {
+    "n_batches": 30,
+    "repetitions_per_batch": 2048,
+    "median_ns": 48513.5041505,
+    "q1_ns": 48416.760131749994,
+    "q3_ns": 49043.36096225,
+    "min_ns": 48305.67041,
+    "max_ns": 49783.55127,
+    "timer_pair_median_ns": 15.0,
+    "timer_pair_fraction_of_median": 0.00030919226023060645,
+    "precision": "PASS",
+    "min_batch_measured_ms": 98.930013,
+    "throughput_Mb_s": 2701.7631955297365
+  },
+  "clock_resolution_ns": 1,
+  "timer_pair_ns_min_median_max": [
+    13,
+    15.0,
+    33
+  ]
+}

@@ -1,0 +1,13 @@
+Platform: Linux-6.12.41-amd64-desktop-rolling-x86_64-with-glibc2.38
+Architecture:                            x86_64
+CPU(s):                                  12
+Model name:                              Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+CPU max MHz:                             4300.0000
+CPU min MHz:                             800.0000
+gcc (Deepin 12.3.0-17deepin17) 12.3.0
+Compilation: gcc -O2 -Wall -Wextra -I src -c src/prng371.c -o src/prng371.o; gcc -O2 -Wall -Wextra -I src -I inputs -c src/benchmark.c -o src/benchmark.o; gcc -O2 src/benchmark.o src/prng371.o -o src/benchmark; no LTO.
+Reference build: gcc -O2 -fPIC -shared -o src/libcooja.so src/prng371.c.
+
+Disclosure: selected non-identifying environment fields; original environment file remains local.
