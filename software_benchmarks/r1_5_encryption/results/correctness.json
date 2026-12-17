@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "original_reference": "software/prng371/golden_prng.py (existing repository reference)",
+  "historical_bmp_hard_gate": false,
+  "reference_1000_match": true,
+  "stream_16384_match_golden": true,
+  "plaintext_sha256": "45883d43004cfb966f8dce2eb8b7cf8c5d916bfbf4bde7c2ad50453a5d3408cc",
+  "stream_sha256": "879b41cb46bbc3de85eea593c4bf4e3d26fffb21dbef9e920b749c05bc88d158",
+  "cipher_sha256": "4a115fe6a5597c307e8243f6c6a5336551be70143a175badc5ff824e3878606f",
+  "recovery_match": true,
+  "repeated_cipher_match": true,
+  "original_bmp_pixel_matches_image_header": true,
+  "historical_encrypted_bmp_pixel_matches": true,
+  "historical_bmp_note": "Pixel comparison is informational unless full source, seed, warmup, stream ordering and encoding provenance are independently established."
+}

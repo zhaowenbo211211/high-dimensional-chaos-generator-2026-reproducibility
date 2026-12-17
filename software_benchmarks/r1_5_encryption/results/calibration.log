@@ -1,0 +1,5 @@
+initialization n=4096 calibration_ns=60759916
+first_usable_word n=4096 calibration_ns=60097098
+keystream_16384 n=2048 calibration_ns=59534146
+block_64 n=2048 calibration_ns=77106228
+complete_image n=2048 calibration_ns=98982074

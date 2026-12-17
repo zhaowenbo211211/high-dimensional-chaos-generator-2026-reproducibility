@@ -1,0 +1,22 @@
+[
+  {
+    "source_description": "historical Cooja application source or 2000-word-warmup reference",
+    "copy": "src/prng371.c",
+    "sha256": "8eb2733d66c8f85f3a136ecc52bded2b0badf396bd0b69aa58c920b4b7b6eaac"
+  },
+  {
+    "source_description": "historical Cooja application source or 2000-word-warmup reference",
+    "copy": "src/prng371.h",
+    "sha256": "a07f1d7170d9f83fdf5d94e75670e30920d8e97d18da126cd6fb6b9ae54cc634"
+  },
+  {
+    "source_description": "historical Cooja application source or 2000-word-warmup reference",
+    "copy": "inputs/image_data.h",
+    "sha256": "4dbf7af41b8df22275e16a53034781c5eef59beb36f2db7fd9aa96e3e0bdcc15"
+  },
+  {
+    "source_description": "historical Cooja application source or 2000-word-warmup reference",
+    "copy": "inputs/golden_ref.txt",
+    "sha256": "e21ce13d872f8bf93f0770b4e0c16c3224c7cf035b261673790d51618f53b803"
+  }
+]
