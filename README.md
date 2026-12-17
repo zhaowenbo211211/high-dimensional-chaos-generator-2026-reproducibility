@@ -2,9 +2,9 @@
 
 Reproducibility materials for the high-dimensional chaos generator.
 
-**Reviewers:** start with the [Reviewer Guide](REVIEWER_GUIDE.md).
+**Reviewers:** start with the [Reviewer Guide](REVIEWER_GUIDE.md). For reference-seed TestU01 reproduction, see the [TestU01 guide](software/prng371/testu01/README.md).
 
-**Local release candidate; public release not authorized. No license has been selected.** Author, third-party and binary-distribution permissions remain to be confirmed. The paper and reference PDFs are not included.
+**This repository is public; no license has been selected.** Author, third-party and binary-distribution permissions remain to be confirmed. The paper and reference PDFs are not included.
 
 The package covers the integer high-dimensional generator and R1–CS parameter synthesis; finite-precision comparison software; fixed-4D PRNG-371 HLS functional source; software reference and historical Figure/Table/validation evidence. R1–LY is the historical code name for R1–CS. See [software](docs/SOFTWARE.md), [hardware](docs/HARDWARE.md), [data](docs/DATA.md) and [reproducibility](docs/REPRODUCIBILITY.md).
 

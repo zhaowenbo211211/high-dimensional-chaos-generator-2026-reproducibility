@@ -1,0 +1,95 @@
+APPEARANCE_BEGIN seed=1000,2000,3000,4000 warmup64=2000 ordering=low32_then_high32
+SEGMENT_START segment=1 half32_offset=0 high_pending=0
+***********************************************************
+HOST = [REDACTED]
+
+PRNG-371 low32/high32
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 10000000,   K = 1000000000,   r = 27,   s = 3,   L = 15
+
+   Sequences of n = (K + Q)L =  15150000000 bits
+   Q = 10000000 initialization blocks
+   K = 1000000000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.90
+p-value of test                       :    0.18
+
+-----------------------------------------------
+CPU time used                    :  00:00:58.15
+
+Generator state:
+
+
+
+
+SEGMENT_RESULT segment=1 half32_start=0 half32_end_exclusive=5050000000 high_pending=0 statistic=0.90013341884301101 p=0.18402462669200892
+SEGMENT_START segment=2 half32_offset=5050000000 high_pending=0
+***********************************************************
+HOST = [REDACTED]
+
+PRNG-371 low32/high32
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 10000000,   K = 1000000000,   r = 27,   s = 3,   L = 15
+
+   Sequences of n = (K + Q)L =  15150000000 bits
+   Q = 10000000 initialization blocks
+   K = 1000000000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :   -0.23
+p-value of test                       :    0.59
+
+-----------------------------------------------
+CPU time used                    :  00:00:58.10
+
+Generator state:
+
+
+
+
+SEGMENT_RESULT segment=2 half32_start=5050000000 half32_end_exclusive=10100000000 high_pending=0 statistic=-0.22667768630217786 p=0.5896628103751711
+SEGMENT_START segment=3 half32_offset=10100000000 high_pending=0
+***********************************************************
+HOST = [REDACTED]
+
+PRNG-371 low32/high32
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 10000000,   K = 1000000000,   r = 27,   s = 3,   L = 15
+
+   Sequences of n = (K + Q)L =  15150000000 bits
+   Q = 10000000 initialization blocks
+   K = 1000000000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :   -0.63
+p-value of test                       :    0.73
+
+-----------------------------------------------
+CPU time used                    :  00:00:58.11
+
+Generator state:
+
+
+
+
+SEGMENT_RESULT segment=3 half32_start=10100000000 half32_end_exclusive=15150000000 high_pending=0 statistic=-0.62779346916119727 p=0.73493037752347878
+APPEARANCE_COMPLETE bits32_calls=15150000000
